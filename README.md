@@ -110,8 +110,25 @@ The project was run from Prayogshala's Linux terminal using Ollama Cloud. A full
 model response log, cleaned dataset, and all three visualizations listed above.
 
 For assignment evidence, capture the Prayogshala portal/student credentials and the successful
-terminal output. Hide or crop the browser address bar and any session URL/token before saving or
-sharing the screenshot.
+terminal output. The screenshots below are from the completed session; its portal session URL is
+temporary and non-reproducible.
+
+### Screenshots
+
+The following screenshots show the successful Prayogshala run and generated visualizations:
+
+![Prayogshala terminal run showing 147 analyzed posts](docs/screenshots/prayogshala-run.png)
+
+*Prayogshala terminal output: full run completed with 147 analyzed posts.*
+
+![Sentiment distribution chart](docs/screenshots/sentiment-distribution.png)
+
+![Emotion distribution chart](docs/screenshots/emotion-distribution.png)
+
+![Theme distribution chart](docs/screenshots/theme-distribution.png)
+
+*The current theme chart counts free-text model topics; several are one-off labels, so the chart
+does not yet show normalized recurring themes.*
 
 ## Output Shape
 
