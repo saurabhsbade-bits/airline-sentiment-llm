@@ -109,14 +109,16 @@ The application writes:
 
 ## Prayogshala Run Verification
 
-An earlier run from Prayogshala's Linux terminal using Ollama Cloud model
-`deepseek-v4.1-flash` completed with 147 analyzed posts. The review identified that this run used
-file-order selection and source tweet IDs; those issues have since been fixed in the application.
-Rerun the command above to regenerate evidence with the seeded, airline-filtered sample, generated
-post IDs, normalized themes, and a neutral challenge prompt. The model identifier is saved in the
-new `outputs/results.json`.
+The updated code was run from Prayogshala's Linux terminal using the Ollama Cloud model
+`deepseek-v4.1-flash`. The run completed with 150 analyzed posts. The command used the default
+all-airline dataset (no `--airline` filter), with stratified random sampling and the default seed
+`42`. Results use generated post IDs, normalized themes, and a neutral challenge prompt. The
+provider, model, selected airline/filter, seed, and sampling details are recorded in
+`outputs/results.json`.
 
-After the run, commit the generated evidence so it is included with the project:
+The terminal screenshot below records the successful run. The generated `outputs/` files and
+`data/sample_posts.csv` are produced in the Prayogshala workspace. To include the run's actual
+evidence in the repository, commit those generated files there:
 
 ```bash
 git add data/sample_posts.csv outputs/results.json outputs/model_responses.jsonl outputs/cleaned_posts.csv outputs/visualizations
@@ -130,12 +132,15 @@ temporary and non-reproducible.
 
 ### Screenshots
 
-These screenshots document the earlier successful run. Regenerate them after rerunning the updated
-pipeline so their charts reflect seeded airline-filtered sampling and normalized themes:
+The updated-run screenshot confirms completion. The charts below are from the earlier run and should
+be replaced with the latest files from `outputs/visualizations/` if using them as current result
+figures.
+
+![Updated Prayogshala run showing 150 analyzed posts with the reviewed code](docs/screenshots/prayogshala-updated-run.png)
 
 ![Prayogshala terminal run showing 147 analyzed posts](docs/screenshots/prayogshala-run.png)
 
-*Prayogshala terminal output: full run completed with 147 analyzed posts.*
+*Earlier Prayogshala terminal output: 147 analyzed posts.*
 
 ![Sentiment distribution chart](docs/screenshots/sentiment-distribution.png)
 
