@@ -103,6 +103,16 @@ The application writes:
 - `outputs/visualizations/emotion_distribution.png`
 - `outputs/visualizations/theme_distribution.png`
 
+## Prayogshala Run Verification
+
+The project was run from Prayogshala's Linux terminal using Ollama Cloud. A full run with
+`--limit 150` completed and analyzed 147 posts after preprocessing. It generated the aggregate JSON,
+model response log, cleaned dataset, and all three visualizations listed above.
+
+For assignment evidence, capture the Prayogshala portal/student credentials and the successful
+terminal output. Hide or crop the browser address bar and any session URL/token before saving or
+sharing the screenshot.
+
 ## Output Shape
 
 Every post result contains `post_id`, `sentiment`, `emotion`, `topic`, `evidence`, and `confidence`.
