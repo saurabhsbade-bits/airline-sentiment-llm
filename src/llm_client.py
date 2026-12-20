@@ -30,11 +30,52 @@ class LLMClient:
         if not api_key:
             raise RuntimeError("OLLAMA_API_KEY is not configured")
         endpoint = os.getenv("OLLAMA_BASE_URL", "https://ollama.com").rstrip("/")
-        return self._ollama_chat_json(
-            endpoint + "/api/chat",
-            self._ollama_payload(system_prompt, user_prompt),
-            {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-        )
+        payload = {
+            "model": self.model,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            "temperature": 0,
+            "response_format": {"type": "json_object"},
+        }
+        headers = {
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        }
+
+        last_error = None
+        for attempt in range(3):
+            response = self._post(endpoint + "/v1/chat/completions", payload, headers)
+            choices = response.get("choices") or []
+            message = choices[0].get("message", {}) if choices else {}
+            content = message.get("content", "") if isinstance(message, dict) else ""
+            if isinstance(content, str) and content.strip():
+                try:
+                    result = json.loads(content)
+                except json.JSONDecodeError as error:
+                    preview = content.strip().replace("\n", " ")[:160]
+                    last_error = ValueError(
+                        f"invalid JSON response beginning {preview!r}"
+                    )
+                else:
+                    if not isinstance(result, dict):
+                        raise ValueError("Ollama Cloud returned JSON that is not an object")
+                    return result
+            else:
+                reason = response.get("done_reason", "not provided")
+                last_error = ValueError(
+                    f"Ollama Cloud returned empty response content "
+                    f"(finish_reason={reason!r})"
+                )
+
+            if attempt < 2:
+                time.sleep(attempt + 1)
+
+        raise RuntimeError(
+            f"Ollama Cloud model {self.model!r} did not return valid JSON after 3 attempts: "
+            f"{last_error}. Try again or select another model."
+        ) from last_error
 
     def _ollama_chat_json(
         self,

@@ -53,8 +53,11 @@ python main.py --provider ollama-cloud --model "$LLM_MODEL"
 ```
 
 In PowerShell, use `$env:OLLAMA_API_KEY="your-key"` and `$env:LLM_MODEL="your-ollama-model"`.
-The key is sent as a bearer token to `https://ollama.com/api/chat`; do not paste it into source
-files or commit it.
+The key is sent as a bearer token to Ollama's OpenAI-compatible
+`https://ollama.com/v1/chat/completions` endpoint; do not paste it into source files or commit it.
+
+Ollama Cloud requests use JSON response mode. If the model still returns empty or malformed JSON,
+the client retries up to three times and then reports a diagnostic error.
 
 ### Option C: Local Ollama
 
