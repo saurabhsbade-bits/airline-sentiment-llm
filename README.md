@@ -6,7 +6,7 @@ This project uses the Twitter US Airline Sentiment dataset (`Tweets.csv`), origi
 the CrowdFlower/Twitter airline-sentiment task. Dataset files are not tracked in this code repository.
 Download the public mirror to `data/Tweets.csv` with:
 
-```powershell
+```bash
 python scripts/download_dataset.py
 ```
 
@@ -20,10 +20,10 @@ class when available. After preprocessing and duplicate removal, it must retain 
 
 ## Setup
 
-```powershell
-cd "<workspace>"
-py -m venv .venv
-.venv\Scripts\activate
+```bash
+cd airline-sentiment-llm
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
@@ -31,10 +31,12 @@ python -m pip install -r requirements.txt
 
 ### Option A: OpenAI-compatible API
 
-```powershell
-$env:LLM_PROVIDER="openai"
-$env:LLM_MODEL="gpt-4o-mini"
-$env:OPENAI_API_KEY="your-key"
+```bash
+export LLM_PROVIDER="openai"
+export LLM_MODEL="gpt-4o-mini"
+read -rsp "OpenAI API key: " OPENAI_API_KEY
+printf '\n'
+export OPENAI_API_KEY
 python main.py --provider openai --model gpt-4o-mini
 ```
 
@@ -46,14 +48,15 @@ This uses Ollama's hosted API and does not require installing a local Ollama ser
 identifier from the Ollama cloud model catalog, then set the API key as an environment variable:
 
 ```bash
-export OLLAMA_API_KEY="your-key"
+read -rsp "Ollama API key: " OLLAMA_API_KEY
+printf '\n'
+export OLLAMA_API_KEY
 export LLM_PROVIDER="ollama-cloud"
-export LLM_MODEL="your-ollama-model"
-python main.py --provider ollama-cloud --model "$LLM_MODEL"
+export LLM_MODEL="deepseek-v4.1-flash"
 ```
 
-In PowerShell, use `$env:OLLAMA_API_KEY="your-key"` and `$env:LLM_MODEL="your-ollama-model"`.
-The key is sent as a bearer token to Ollama's OpenAI-compatible
+`read -rsp` hides the key as you type. Replace the example model identifier if needed. The key is
+sent as a bearer token to Ollama's OpenAI-compatible
 `https://ollama.com/v1/chat/completions` endpoint; do not paste it into source files or commit it.
 
 Ollama Cloud requests use JSON response mode. If the model still returns empty or malformed JSON,
@@ -63,10 +66,10 @@ the client retries up to three times and then reports a diagnostic error.
 
 Install Ollama and a model, start Ollama, then run:
 
-```powershell
+```bash
 ollama pull llama3.1
-$env:LLM_PROVIDER="ollama"
-$env:LLM_MODEL="llama3.1"
+export LLM_PROVIDER="ollama"
+export LLM_MODEL="llama3.1"
 python main.py --provider ollama --model llama3.1
 ```
 
@@ -78,7 +81,14 @@ or malformed JSON, the client retries up to three times and then reports a diagn
 
 ## Run
 
-```powershell
+```bash
+python scripts/download_dataset.py
+python main.py --dataset data/Tweets.csv --limit 3 --provider ollama-cloud --model "$LLM_MODEL"
+```
+
+If the small test succeeds, run the assignment analysis:
+
+```bash
 python main.py --dataset data/Tweets.csv --limit 150 --provider ollama-cloud --model "$LLM_MODEL"
 ```
 
@@ -110,7 +120,7 @@ representative posts, preprocessing statistics, and the complete challenge-post 
 
 ## Tests
 
-```powershell
+```bash
 python -m pytest -q tests
 ```
 
