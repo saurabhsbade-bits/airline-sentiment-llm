@@ -1,0 +1,8 @@
+Analyze a single airline social-media post and return valid JSON with:
+post_id, sentiment, emotion, topic, evidence, and confidence.
+
+Sentiment: Positive, Negative, or Neutral.
+Emotion: joy, anger, frustration, sadness, excitement, uncertainty, Other, or Not identifiable.
+Confidence: a number between 0 and 1.
+
+Account for mixed sentiment, sarcasm, slang, abbreviations, hashtags, emojis, and context.

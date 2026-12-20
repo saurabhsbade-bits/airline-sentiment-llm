@@ -1,0 +1,4 @@
+Analyze the complete challenge post, identify the overall Negative sentiment, identify excitement,
+frustration, and anger, extract interface/update, app stability/payment, and customer support aspects,
+assign an aspect sentiment and evidence, provide confidence, and explain why the negative issues
+outweigh the positive interface comment. Return valid JSON.
