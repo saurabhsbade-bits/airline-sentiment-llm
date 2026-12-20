@@ -84,3 +84,35 @@ def test_ollama_cloud_requires_api_key():
             assert "OLLAMA_API_KEY" in str(error)
         else:
             raise AssertionError("Expected missing Ollama API key to raise RuntimeError")
+
+
+def test_ollama_cloud_retries_empty_response_then_parses_json():
+    client = LLMClient(provider="ollama-cloud", model="test-model")
+    responses = [
+        {"message": {"content": ""}, "done_reason": "stop"},
+        {"message": {"content": '{"ok": true}'}},
+    ]
+    with patch.dict(os.environ, {"OLLAMA_API_KEY": "test-secret"}, clear=False):
+        with patch.object(client, "_post", side_effect=responses) as post:
+            with patch("src.llm_client.time.sleep"):
+                assert client.complete_json("system", "user") == {"ok": True}
+
+    assert post.call_count == 2
+    assert post.call_args_list[0].args[1]["think"] is False
+
+
+def test_ollama_cloud_reports_repeated_empty_response():
+    client = LLMClient(provider="ollama-cloud", model="test-model")
+    empty_response = {"message": {"content": ""}, "done_reason": "stop"}
+    with patch.dict(os.environ, {"OLLAMA_API_KEY": "test-secret"}, clear=False):
+        with patch.object(client, "_post", return_value=empty_response) as post:
+            with patch("src.llm_client.time.sleep"):
+                try:
+                    client.complete_json("system", "user")
+                except RuntimeError as error:
+                    assert "empty message content" in str(error)
+                    assert "3 attempts" in str(error)
+                else:
+                    raise AssertionError("Expected empty model output to raise RuntimeError")
+
+    assert post.call_count == 3

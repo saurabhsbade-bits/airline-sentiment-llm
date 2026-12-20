@@ -70,6 +70,9 @@ python main.py --provider ollama --model llama3.1
 The local Ollama server does not use this API key. API keys are read only from environment variables
 and must not be written to source code or output files.
 
+Ollama requests disable separate thinking output and ask for JSON. If the model still returns empty
+or malformed JSON, the client retries up to three times and then reports a diagnostic error.
+
 ## Run
 
 ```powershell

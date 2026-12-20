@@ -1,5 +1,6 @@
 import json
 import os
+import time
 import urllib.request
 
 
@@ -19,22 +20,55 @@ class LLMClient:
 
     def _ollama(self, system_prompt: str, user_prompt: str) -> dict:
         endpoint = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-        response = self._post(endpoint.rstrip("/") + "/api/chat", self._ollama_payload(system_prompt, user_prompt))
-        content = response["message"]["content"]
-        return json.loads(content)
+        return self._ollama_chat_json(
+            endpoint.rstrip("/") + "/api/chat",
+            self._ollama_payload(system_prompt, user_prompt),
+        )
 
     def _ollama_cloud(self, system_prompt: str, user_prompt: str) -> dict:
         api_key = os.getenv("OLLAMA_API_KEY")
         if not api_key:
             raise RuntimeError("OLLAMA_API_KEY is not configured")
         endpoint = os.getenv("OLLAMA_BASE_URL", "https://ollama.com").rstrip("/")
-        response = self._post(
+        return self._ollama_chat_json(
             endpoint + "/api/chat",
             self._ollama_payload(system_prompt, user_prompt),
             {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
         )
-        content = response["message"]["content"]
-        return json.loads(content)
+
+    def _ollama_chat_json(
+        self,
+        url: str,
+        payload: dict,
+        headers: dict | None = None,
+    ) -> dict:
+        last_error = None
+        for attempt in range(3):
+            response = self._post(url, payload, headers)
+            message = response.get("message", {})
+            content = message.get("content", "") if isinstance(message, dict) else ""
+            if isinstance(content, str) and content.strip():
+                try:
+                    result = json.loads(content)
+                except json.JSONDecodeError as error:
+                    last_error = error
+                else:
+                    if not isinstance(result, dict):
+                        raise ValueError("Ollama returned JSON that is not an object")
+                    return result
+            else:
+                reason = response.get("done_reason", "not provided")
+                last_error = ValueError(
+                    f"Ollama returned empty message content (done_reason={reason!r})"
+                )
+
+            if attempt < 2:
+                time.sleep(attempt + 1)
+
+        raise RuntimeError(
+            f"Ollama model {self.model!r} did not return valid JSON after 3 attempts: "
+            f"{last_error}. Try again or select another model."
+        ) from last_error
 
     def _ollama_payload(self, system_prompt: str, user_prompt: str) -> dict:
         return {
@@ -45,6 +79,7 @@ class LLMClient:
             ],
             "stream": False,
             "format": "json",
+            "think": False,
         }
 
     def _openai(self, system_prompt: str, user_prompt: str) -> dict:
