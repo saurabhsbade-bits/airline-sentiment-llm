@@ -1,0 +1,1350 @@
+{
+  "dataset_subject": "U.S. airline social-media posts",
+  "preprocessing": {
+    "original_count": 14640,
+    "missing_text_removed": 0,
+    "duplicates_removed": 155,
+    "selected_count": 150,
+    "cleaned_selected_count": 147
+  },
+  "total_analyzed": 147,
+  "sentiment_counts": {
+    "Neutral": 28,
+    "Negative": 61,
+    "Positive": 58
+  },
+  "sentiment_percentages": {
+    "Positive": 39.46,
+    "Neutral": 19.05,
+    "Negative": 41.5
+  },
+  "dominant_emotions": {
+    "frustration": 57,
+    "excitement": 28,
+    "joy": 27,
+    "uncertainty": 22,
+    "Not identifiable": 7,
+    "Other": 4,
+    "sadness": 1,
+    "anger": 1
+  },
+  "recurring_themes": [
+    {
+      "topic": "unclear or ambiguous post",
+      "count": 1
+    },
+    {
+      "topic": "added commercials to the airline experience",
+      "count": 1
+    },
+    {
+      "topic": "travel/taking another trip",
+      "count": 1
+    },
+    {
+      "topic": "intrusive in-flight entertainment",
+      "count": 1
+    },
+    {
+      "topic": "negative aspect or complaint",
+      "count": 1
+    },
+    {
+      "topic": "in-flight annoyance from something playing",
+      "count": 1
+    },
+    {
+      "topic": "in-flight music earworm",
+      "count": 1
+    },
+    {
+      "topic": "missed opportunity for a men without hats parody in an airline social-media post",
+      "count": 1
+    },
+    {
+      "topic": "new realization or changed status",
+      "count": 1
+    },
+    {
+      "topic": "flight experience and early arrival",
+      "count": 1
+    },
+    {
+      "topic": "teen suicide public health statistic",
+      "count": 1
+    },
+    {
+      "topic": "preference for pretty graphics over minimal iconography",
+      "count": 1
+    },
+    {
+      "topic": "great deal and trip planning",
+      "count": 1
+    },
+    {
+      "topic": "positive airline travel experience and stress-free flying",
+      "count": 1
+    },
+    {
+      "topic": "customer gratitude/appreciation",
+      "count": 1
+    }
+  ],
+  "challenge_task": {
+    "post_id": "challenge-post",
+    "sentiment": "Negative",
+    "emotions": [
+      "excitement",
+      "frustration",
+      "anger"
+    ],
+    "aspects": [
+      {
+        "topic": "interface/update",
+        "sentiment": "Positive",
+        "evidence": "interface looks much cleaner",
+        "confidence": 0.85
+      },
+      {
+        "topic": "app stability/payment",
+        "sentiment": "Negative",
+        "evidence": "app keeps crashing whenever I try to make a payment",
+        "confidence": 0.95
+      },
+      {
+        "topic": "customer support",
+        "sentiment": "Negative",
+        "evidence": "support team has not responded",
+        "confidence": 0.9
+      }
+    ],
+    "evidence": "The app keeps crashing during payment, support has not responded, and the user is honestly furious.",
+    "confidence": 0.95,
+    "justification": "The overall sentiment is Negative because the positive comment about the cleaner interface is outweighed by the payment crashes, unresponsive customer support, and explicit anger."
+  },
+  "representative_posts": [
+    {
+      "post_id": "5.70306e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "Unclear or ambiguous post",
+      "evidence": "The post text is only 'What said.' and contains no identifiable sentiment or airline-related context.",
+      "confidence": 0.2
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Added commercials to the airline experience",
+      "evidence": "plus you've added commercials to the experience.. tacky.",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "travel/taking another trip",
+      "evidence": "Must mean I need to take another trip!",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Intrusive in-flight entertainment",
+      "evidence": "“really aggressive to blast obnoxious ‘entertainment’ in your guests’ faces & they have little recourse”",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "negative aspect or complaint",
+      "evidence": "\"and it's a really big bad thing about it\"",
+      "confidence": 0.65
+    }
+  ],
+  "visualizations": {
+    "sentiment": "C:\\Users\\saura\\OneDrive\\Desktop\\Saurabh MTech\\Sem 3\\NLP\\outputs\\visualizations\\sentiment_distribution.png",
+    "emotion": "C:\\Users\\saura\\OneDrive\\Desktop\\Saurabh MTech\\Sem 3\\NLP\\outputs\\visualizations\\emotion_distribution.png",
+    "themes": "C:\\Users\\saura\\OneDrive\\Desktop\\Saurabh MTech\\Sem 3\\NLP\\outputs\\visualizations\\theme_distribution.png"
+  },
+  "post_results": [
+    {
+      "post_id": "5.70306e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "Unclear or ambiguous post",
+      "evidence": "The post text is only 'What said.' and contains no identifiable sentiment or airline-related context.",
+      "confidence": 0.2
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Added commercials to the airline experience",
+      "evidence": "plus you've added commercials to the experience.. tacky.",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "travel/taking another trip",
+      "evidence": "Must mean I need to take another trip!",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Intrusive in-flight entertainment",
+      "evidence": "“really aggressive to blast obnoxious ‘entertainment’ in your guests’ faces & they have little recourse”",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "negative aspect or complaint",
+      "evidence": "\"and it's a really big bad thing about it\"",
+      "confidence": 0.65
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "in-flight annoyance from something playing",
+      "evidence": "\"seriously would pay $30 a flight for seats that didn't have this playing\" and \"it's really the only bad thing about flying VA\"",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70301e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "In-flight music earworm",
+      "evidence": "nearly every time I fly VX this “ear worm” won’t go away :)",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.703e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Missed opportunity for a Men Without Hats parody in an airline social-media post",
+      "evidence": "Really missed a prime opportunity for Men Without Hats parody, there.",
+      "confidence": 0.6
+    },
+    {
+      "post_id": "5.703e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "new realization or changed status",
+      "evidence": "\"Well, I didn't..but NOW I DO! :-D\" uses an exclamation and smiling emoji, indicating a positive/excited tone.",
+      "confidence": 0.6
+    },
+    {
+      "post_id": "5.70295e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "flight experience and early arrival",
+      "evidence": "\"it was amazing, and arrived an hour early. You're too good to me.\"",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.70294e+17",
+      "sentiment": "Negative",
+      "emotion": "sadness",
+      "topic": "teen suicide public health statistic",
+      "evidence": "suicide is the second leading cause of death among teens 10-24",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.7029e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "preference for pretty graphics over minimal iconography",
+      "evidence": "I <3 pretty graphics. so much better than minimal iconography. :D",
+      "confidence": 0.93
+    },
+    {
+      "post_id": "5.7029e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "great deal and trip planning",
+      "evidence": "\"This is such a great deal! Already thinking about my 2nd trip...\"",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.70287e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Positive airline travel experience and stress-free flying",
+      "evidence": "\"I'm flying your #fabulous #Seductive skies again! U take all the #stress away from travel\"",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.70286e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "customer gratitude/appreciation",
+      "evidence": "The post simply says \"Thanks!\" indicating appreciation.",
+      "confidence": 0.75
+    },
+    {
+      "post_id": "5.70282e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "SFO-PDX flight schedule missing",
+      "evidence": "\"SFO-PDX schedule is still MIA.\" Indicates the schedule remains unavailable/missing, expressing frustration.",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.70278e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Anticipation for first cross-country flight with Virgin America",
+      "evidence": "\"So excited for my first cross country flight\" and \"heard nothing but great things about Virgin America\"",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.70277e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Inflight seating discomfort and lack of personal space",
+      "evidence": "couldn't fully sit in my seat due to two large gentleman on either side of me. HELP!",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.70271e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "flying/air travel",
+      "evidence": "Post says 'I ❤️ flying' with smiling and thumbs-up emojis.",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.70268e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Route request for BOS-FLL flights",
+      "evidence": "\"BOS-FLL PLEASE!! I want to fly with only you.\"",
+      "confidence": 0.94
+    },
+    {
+      "post_id": "5.70266e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Pricing and fare comparison",
+      "evidence": "why are your first fares in May over three times more than other carriers when all seats are available to select??",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.70264e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "airline graphic",
+      "evidence": "I love this graphic.",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70259e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "brand perception and innovation",
+      "evidence": "\"I love the hipster innovation. You are a feel good brand.\"",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.70259e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "BOS-LAS nonstop route permanence",
+      "evidence": "Asks whether BOS>LAS nonstop will be made permanent 'anytime soon'; no positive or negative language.",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.70257e+17",
+      "sentiment": "Negative",
+      "emotion": "anger",
+      "topic": "seat reservation complaint",
+      "evidence": "you guys messed up my seating.. I reserved seating with my friends and you guys gave my seat away .. 😡",
+      "confidence": 0.97
+    },
+    {
+      "post_id": "5.70249e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Status match program application and lack of response",
+      "evidence": "I applied and it's been three weeks. Called and emailed with no response.",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.7024e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Vegan food options unavailable and not disclosed on website",
+      "evidence": "What happened 2 ur vegan food options?! ... i know I won't be able 2 eat anything for next 6 hrs #fail",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.70218e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "reunion/return announcement",
+      "evidence": "\"Don't worry we'll be together very soon\" conveys playful reassurance and anticipation.",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.70208e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "lack of cold air/ventilation on a flight",
+      "evidence": "\"amazing to me that we can't get any cold air from the vents\" with hashtags #noair #worstflightever #roasted",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.70125e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Discomfort with middle seat on a red-eye flight",
+      "evidence": "LAX to EWR - Middle seat on a red eye. Such a noob maneuver.",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70114e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Flight booking and Elevate number linking issue",
+      "evidence": "can't add my elevate no. cause i entered my middle name during Flight Booking Problems 😢",
+      "confidence": 0.86
+    },
+    {
+      "post_id": "5.70095e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Club at SFO hours of operation accuracy",
+      "evidence": "User asks whether the online posted hours for the Club at SFO are current.",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.70088e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Lost headphones and unresponsive lost-and-found",
+      "evidence": "left expensive headphones on flight... No one answering L&F number at LAX!",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.70085e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "waiting for a return phone call and preferring online self-service",
+      "evidence": "awaiting my return phone call, just would prefer to use your online self-service option :(",
+      "confidence": 0.88
+    },
+    {
+      "post_id": "5.70077e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "new airline flights to Hawaii",
+      "evidence": "this is great news! America could start flights to Hawaii by end of year",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70052e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "airline cabin mood lighting experience",
+      "evidence": "\"Nice RT : Vibe with the moodlight from takeoff to touchdown.\"",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.70051e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "airline mood lighting experience",
+      "evidence": "Moodlighting is the only way to fly! Best experience EVER! Cool and calming. 💜✈ #MoodlitMonday",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.70045e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "airline praise",
+      "evidence": "\"Best airline around, hands down!\"",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.70039e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Flight booking availability to Hawaii",
+      "evidence": "when can I book my flight to Hawaii??",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.70036e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "chat support unavailable on airline website",
+      "evidence": "Your chat support is not working on your site",
+      "confidence": 0.93
+    },
+    {
+      "post_id": "5.70034e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "scenic view of Los Angeles and rain in the mountains",
+      "evidence": "View of downtown Los Angeles, the Hollywood Sign, and beyond that rain in the mountains!",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.70025e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Elevate account flight linking issue",
+      "evidence": "having a hard time getting my flights added to my Elevate account. Help?",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.70016e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "requesting help to win a flight bid upgrade for LAX to SEA",
+      "evidence": "plz help me win my bid upgrade for my flight 2/27 LAX-->SEA!! 🍷👍💺✈️",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.70015e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Using an unused ticket after relocating to a city the airline does not serve",
+      "evidence": "I have an unused ticket but moved to a new city where you don't fly. How can I fly with you before it expires?",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.70014e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Flight on-time status inquiry for Dallas to Seattle on Feb 24",
+      "evidence": "are flights leaving Dallas for Seattle on time Feb 24?",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.70012e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Airline loyalty status and praise",
+      "evidence": "\"I'm #elevategold for a good reason: you rock!!\" explicitly praises the airline.",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.70011e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Aspirational dream theme",
+      "evidence": "The post consists solely of the word \"DREAM\", suggesting a positive, aspirational message.",
+      "confidence": 0.55
+    },
+    {
+      "post_id": "5.70011e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "airline experience (unspecified)",
+      "evidence": "\"wow this just blew my mind\"",
+      "confidence": 0.6
+    },
+    {
+      "post_id": "5.70011e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Oscars 2015 Sound of Music tribute",
+      "evidence": "Post references \"#tribute #SoundOfMusic #Oscars2015\" and says \"I think agree,\" indicating positive agreement.",
+      "confidence": 0.65
+    },
+    {
+      "post_id": "5.7001e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "entertainment experience",
+      "evidence": "All were entertaining",
+      "confidence": 0.55
+    },
+    {
+      "post_id": "5.70009e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Flight status and delay concern",
+      "evidence": "Was supposed to take off 30 minutes ago. Website still shows \"On Time\" not \"In Flight\".",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.70007e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Airline safety video featuring Julie Andrews",
+      "evidence": "Positive comment about Julie Andrews, but ends with 'NO to', indicating objection to something in the post.",
+      "confidence": 0.6
+    },
+    {
+      "post_id": "5.70004e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Request about airline service from Atlanta",
+      "evidence": "wish you flew out of Atlanta.. Soon?",
+      "confidence": 0.65
+    },
+    {
+      "post_id": "5.70001e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "strong preference for Julie Andrews",
+      "evidence": "\"Julie Andrews. Hands down.\" expresses an emphatic endorsement.",
+      "confidence": 0.7
+    },
+    {
+      "post_id": "5.7e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Flight schedule inquiry for Dallas to LA on February 24th",
+      "evidence": "Will flights be leaving Dallas for LA on February 24th?",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69996e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Booking website page not loading for advertised fare deal",
+      "evidence": "excited about your $99 LGA->DAL deal, but I've been trying 2 book since last week & the page never loads",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69996e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "music/guilty pleasure on Spotify",
+      "evidence": "\"you know it. Need it on my spotify stat #guiltypleasures\"",
+      "confidence": 0.65
+    },
+    {
+      "post_id": "5.6999e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Admiration for Lady Gaga/celebrity praise",
+      "evidence": "\"She is amazing! 😊\"",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.6999e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "mention of Carrie",
+      "evidence": "Post only says \"- Carrie!\" with no clear sentiment context.",
+      "confidence": 0.3
+    },
+    {
+      "post_id": "5.6999e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "Feedback request about a new marketing song",
+      "evidence": "\"New marketing song? let us know what you think?\"",
+      "confidence": 0.7
+    },
+    {
+      "post_id": "5.69989e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Reaction to a performance lineup (Julie Andrews, Lady Gaga, Carrie); not airline-related",
+      "evidence": "\"Lady Gaga wow'd me last night\" expresses enthusiasm, though \"Carrie? Meh.\" is mildly dismissive; no airline content present.",
+      "confidence": 0.62
+    },
+    {
+      "post_id": "5.69989e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Missing Elevate flight credits after customer service request",
+      "evidence": "I called a 3-4 weeks ago about adding 3 flights from 2014 to my Elevate..they still haven't shown up..help!",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69988e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "preference for Carrie Underwood among great options",
+      "evidence": "\"all are great , but I have to go with #CarrieUnderwood 😍👌\"",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69987e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "first claim or ownership of something",
+      "evidence": "\"Sorry, Mary Martin had it first!\"",
+      "confidence": 0.35
+    },
+    {
+      "post_id": "5.69986e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "preference for classic airline options",
+      "evidence": "\"love all three but you really can't beat the classics!\"",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69982e+17",
+      "sentiment": "Negative",
+      "emotion": "uncertainty",
+      "topic": "Flight check-in issue and status request",
+      "evidence": "Tried to check in could not. Status please.",
+      "confidence": 0.72
+    },
+    {
+      "post_id": "5.69977e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "customer service response and callback request",
+      "evidence": "been trying to get through for an hour. can someone call me please?",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69974e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Customer service hold time and rebooking request for an earlier flight",
+      "evidence": "I'm on hold for 40-50 minutes -- are there any earlier flights from LA to NYC tonight",
+      "confidence": 0.86
+    },
+    {
+      "post_id": "5.69973e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Airline award for best deals",
+      "evidence": "Congrats on winning the award for Best Deals from an Airline (US)",
+      "confidence": 0.88
+    },
+    {
+      "post_id": "5.69967e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Lost baggage",
+      "evidence": "everything was fine until you lost my bag",
+      "confidence": 0.97
+    },
+    {
+      "post_id": "5.69962e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Reservation change fee waiver via phone vs online",
+      "evidence": "Do I need to modify on phone to waive change fee? Or can I do online?",
+      "confidence": 0.86
+    },
+    {
+      "post_id": "5.6995e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "Customer service follow-up regarding a tracking number",
+      "evidence": "I emailed your customer service team. Let me know if you need the tracking number.",
+      "confidence": 0.72
+    },
+    {
+      "post_id": "5.69949e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Adding baggage after booking",
+      "evidence": "I just booked a flight but need to add baggage, how can I do this?",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.69946e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "LAX lounge cleanliness and value",
+      "evidence": "$40 for dirty tables and floors?",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69943e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Positive airline experience with new plane and great crew",
+      "evidence": "it's been a great ride in a new plane with great crew. All airlines should be like this.",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69942e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "billing correction after flight",
+      "evidence": "\"Any way we can correct my bill ?\" indicates a billing issue despite the initial \"awesome.\"",
+      "confidence": 0.72
+    },
+    {
+      "post_id": "5.69941e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Inflight entertainment featuring student films",
+      "evidence": "watch some of the best student films in the country at 35,00 feet! #CMFat3500feet",
+      "confidence": 0.88
+    },
+    {
+      "post_id": "5.6994e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "media baggage policy/rates inquiry",
+      "evidence": "do you have a different rate/policy for media Bags?",
+      "confidence": 0.8
+    },
+    {
+      "post_id": "5.69935e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "customer service and contacting a human agent",
+      "evidence": "what is going on with customer service? Is there anyway to speak to a human asap?",
+      "confidence": 0.88
+    },
+    {
+      "post_id": "5.69934e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "status of Doom",
+      "evidence": "what happened to Doom?!",
+      "confidence": 0.6
+    },
+    {
+      "post_id": "5.69934e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "business traveler support and customer service complaint",
+      "evidence": "why can't you supp the biz traveler like and have customer service like #neverflyvirginforbusiness",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69934e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "interest in applying for inflight crew/flight attendant role",
+      "evidence": "\"Im 100% interested\" and hashtags #flightattendant #dreampath",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69933e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Praise for airline compared with delays on other airlines",
+      "evidence": "\"you're the best!!\" and complains that other airlines cause delays",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69933e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "airline dissatisfaction and flight cancellations",
+      "evidence": "\"I have no interesting flying with you after this. I will Cancelled Flight my next four flights I planned.#neverflyvirginforbusiness\"",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.69929e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Airline customer experience and dissatisfaction",
+      "evidence": "\"it was a disappointing experience\" and \"#neverflyvirgin\"",
+      "confidence": 0.97
+    },
+    {
+      "post_id": "5.69927e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Elevate account flight addition",
+      "evidence": "I’m having trouble adding this flight my wife booked to my Elevate account. Help?",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.69923e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Unable to access reservation online",
+      "evidence": "Can't bring up my reservation online using Flight Booking Problems code",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.69922e+17",
+      "sentiment": "Neutral",
+      "emotion": "Other",
+      "topic": "Distribution of Elevate avatars",
+      "evidence": "Random Q about the distribution of elevate avatars and a playful bet that the kitty has a disproportionate share",
+      "confidence": 0.6
+    },
+    {
+      "post_id": "5.69921e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Trip change assistance and website issue",
+      "evidence": "I am trying to #change my trip ... VA home page will not let me",
+      "confidence": 0.86
+    },
+    {
+      "post_id": "5.69919e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "website outage and restoration time",
+      "evidence": "Why is the site down? When will it be back up?",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.69916e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Playful aviation navigation reference to RNP (Required Navigation Performance)",
+      "evidence": "\"You down with RNP?\" \"Yeah you know me!\" is an enthusiastic parody of the 'OPP' lyric.",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.69913e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Missing loyalty program points",
+      "evidence": "i did not get points on my elevate account for my most recent flight, how do i add the flight and points to my account?",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.69912e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "flight cancellation despite other flights departing, with positive mention of onboard TV/video",
+      "evidence": "I like the TV and interesting video . Just disappointed in Cancelled Flightled flight when other flights went out to jfk on Saturday .",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.69912e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Flight delay and late-flight baggage policy for business travel",
+      "evidence": "\"just landed in LAX, an hour after I should of been here\" and \"Your no Late Flight bag check is not business travel friendly\"",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69911e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "flight 345 redirection inquiry",
+      "evidence": "why is flight 345 redirected?",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.69911e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Website outage and poor user experience",
+      "evidence": "\"Is it me, or is your website down?\" and \"your new website isn't a great user experience\"",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69909e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Website check-in and baggage add failure",
+      "evidence": "I can't check in or add a bag. Your website isn't working. I've tried both desktop and mobile",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69907e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "airline boarding and baggage handling inconsistency",
+      "evidence": "Let 2 scanned in passengers leave the plane than told someone to remove their bag from 1st class bin? #uncomfortable",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.69897e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Customer service contact for flight reservation",
+      "evidence": "What is your phone number. I can't find who to call about a flight reservation.",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.69894e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Customer service and website unresponsiveness",
+      "evidence": "Website is useless and no one is answering the phone.",
+      "confidence": 0.97
+    },
+    {
+      "post_id": "5.69894e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Adding a companion/pet to an LAX-SF reservation",
+      "evidence": "trying to add my boy Prince to my ressie. SF this Thursday from LAX",
+      "confidence": 0.72
+    },
+    {
+      "post_id": "5.69892e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Baggage check process causing missed flight and lost business",
+      "evidence": "I missed my morning appointments and you lost my business.",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69891e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "new music recommendation",
+      "evidence": "check out new music",
+      "confidence": 0.55
+    },
+    {
+      "post_id": "5.69891e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Unexpected layover and perceived airline sneakiness",
+      "evidence": "\"direct flight FLL->SFO have unexpected layover in Vegas 4 fuel\" and \"#sneaky\"",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69887e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Late flight bag check causing missed flight and appointment",
+      "evidence": "your no Late Flight bag check just lost you my business. I missed flight and AM apt.",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69887e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Praise for airline customer service representative",
+      "evidence": "\"amazing customer service, again! 💕💕 RaeAnn in SF - she's the best!\"",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69885e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Customer service phone line",
+      "evidence": "called your service line and was hung up on; 'This is awesome' with #sarcasm",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69884e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Website check-in technical issue and payment security concern",
+      "evidence": "your site is tripping... getting the plain text version. I am reluctant to enter any card info.",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69882e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Flight status after weather rebooking",
+      "evidence": "Changed to 24th due weather. Looks like flight still on?",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.69874e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Cheap flight getaway deals",
+      "evidence": "getaway deals through May, from $59 one-way. Lots of cool cities #CheapFlights",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69872e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Positive weekly greeting with travel theme",
+      "evidence": "\"Have a great week 🌞✈\" expresses a cheerful wish and uses sun/airplane emojis positively.",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69861e+17",
+      "sentiment": "Positive",
+      "emotion": "Other",
+      "topic": "Request for airline to return to PHL to escape cold weather",
+      "evidence": "come back to #PHL already... take us out of this horrible cold. #pleasecomeback",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.69848e+17",
+      "sentiment": "Negative",
+      "emotion": "uncertainty",
+      "topic": "Concern about flight delay due to a technical stop",
+      "evidence": "should I be concerned that I am about to fly on a plane that needs to be delayed due to a \"tech stop\"?",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.69814e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Airline customer service and flying experience",
+      "evidence": "is the best airline I have flown on.Easy to change your reservation,helpful representatives & a comfortable flying experience",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69778e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Praise for airline representative customer service",
+      "evidence": "Another rep kicked butt! Naelah represents your team so beautifully!! Thank you!!",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69774e+17",
+      "sentiment": "Positive",
+      "emotion": "Other",
+      "topic": "Front-end outage during booking with secure back-end",
+      "evidence": "\"front-end design is down right now; but it was cool to still book my ticket b/c all your back-end was secure\"",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.6977e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Gate staff entertaining passengers during flight delay",
+      "evidence": "Love the team running Gate E9 at LAS tonight... they kept things entertaining",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.69748e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Website cross-browser compatibility complaint",
+      "evidence": "\"Use another browser!\" ... \"doesn't have a cross-browser compatible website?\"",
+      "confidence": 0.92
+    },
+    {
+      "post_id": "5.69741e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "flight booking website outage",
+      "evidence": "\"Flight Booking Problems site is totally down. Folks, what is the problem?\"",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.69738e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Flight delay for connecting passengers despite good customer service",
+      "evidence": "I like the customer service but a 40 min delay just for connecting passengers seems too long.",
+      "confidence": 0.85
+    },
+    {
+      "post_id": "5.69714e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Praise for airline crew and customer service",
+      "evidence": "\"thanks to your outstanding NYC-JFK crew who moved mountains to get me home to San Francisco tonight!\"",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.69675e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Praise for airline team and customer service",
+      "evidence": "you have the absolute best team and customer service ever... Every time I fly with you I'm delighted. Thank you!",
+      "confidence": 0.99
+    },
+    {
+      "post_id": "5.69674e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "complimentary first class upgrade policy",
+      "evidence": "Do you provide complimentary upgrades to first class, if there are available seats?",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.69666e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Flight change and long phone wait time",
+      "evidence": "\"120 min wait time on phone. Im calling intern. Help!!\"",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69652e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Airline flight experience",
+      "evidence": "\"completely awesome experience\" and \"Thanks for such an awesome flight and depart time\"",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69649e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "In-flight entertainment availability (watching the Oscars on a JFK->SFO flight)",
+      "evidence": "How can I watch the #Oscars2015 on my JFK->SFO flight? — a factual question about onboard viewing options with no expressed positive or negative opinion",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.69643e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "Flight cancellation inquiry",
+      "evidence": "Asks whether flight 882 is cancelled and what to do if it is.",
+      "confidence": 0.86
+    },
+    {
+      "post_id": "5.69643e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Check-in process does not link to TSA PreCheck",
+      "evidence": "you are failing your customers because your check in process does not link to TSA pre-check",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69634e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Poor airline customer service and inadequate apology",
+      "evidence": "\"Terrible airline! Just gave us a hotel hotline number and said sorry\"",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69634e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "flight arrival status inquiry",
+      "evidence": "asks whether flight number 276 from SFO to Cabo San Lucas has arrived yet",
+      "confidence": 0.88
+    },
+    {
+      "post_id": "5.69633e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Poor assistance after flight cancellation",
+      "evidence": "your assistance yesterday when u Cancelled Flightled our flight was to give us a hotel hotline Shame on you!",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.6963e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Flight delay and airline dissatisfaction",
+      "evidence": "\"Another delayed flight? #likingyoulessandless\"",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69627e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "service dog registration and customer service wait",
+      "evidence": "The phone queue is an hour or longer. Pls advise",
+      "confidence": 0.87
+    },
+    {
+      "post_id": "5.69626e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "In-flight entertainment: watching the Oscars on a flight",
+      "evidence": "you ROCK for making it so I can watch #Oscars on my flight!!",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69626e+17",
+      "sentiment": "Neutral",
+      "emotion": "Not identifiable",
+      "topic": "music release or announcement",
+      "evidence": "\"dropped a track on you..\" is ambiguous and does not clearly express positive or negative sentiment.",
+      "confidence": 0.3
+    },
+    {
+      "post_id": "5.6962e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "enthusiastic agreement/affection",
+      "evidence": "\"always!! Xoxo\" expresses enthusiastic affirmation and affection.",
+      "confidence": 0.65
+    },
+    {
+      "post_id": "5.69616e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "customer service representative",
+      "evidence": "best customer service rep in the world! #irmafromDallas takes the cake!!",
+      "confidence": 0.98
+    },
+    {
+      "post_id": "5.69615e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "request for an earlier flight out of LAX",
+      "evidence": "\"Can you find us a flt out of LAX that is sooner than midnight on Monday? That would be great customer service 😃\" — likely sarcastic/frustrated request for rebooking.",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.69614e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Praise for helpful airline staff and comfort",
+      "evidence": "you have amazing staff & super helpful ... they have spoiled me with comfort!!",
+      "confidence": 0.96
+    },
+    {
+      "post_id": "5.696e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "customer service acknowledgment",
+      "evidence": "\"Always have it together!! You're welcome!\" expresses a positive, helpful tone in a customer-service exchange.",
+      "confidence": 0.65
+    },
+    {
+      "post_id": "5.69596e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "Returning home from travel",
+      "evidence": "\"#flight home to #dc #sunset ... #backtowinter back to #work! #refreshed\" — the sunset and 'refreshed' framing make the return feel positive despite going back to work/winter.",
+      "confidence": 0.82
+    },
+    {
+      "post_id": "5.69587e+17",
+      "sentiment": "Neutral",
+      "emotion": "uncertainty",
+      "topic": "special assistance and priority boarding when traveling alone with children and an infant",
+      "evidence": "is there special assistance if I travel alone w/2 kids and 1 infant? Priority boarding?",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69581e+17",
+      "sentiment": "Positive",
+      "emotion": "joy",
+      "topic": "ticket purchase and customer satisfaction",
+      "evidence": "tickets are purchased and customer is happy ;-)",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69354e+17",
+      "sentiment": "Positive",
+      "emotion": "Other",
+      "topic": "Appreciation for a new follower",
+      "evidence": "\"Thank you for the follow\" expresses gratitude and a polite positive tone.",
+      "confidence": 0.9
+    },
+    {
+      "post_id": "5.69318e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "Airline status match/upgrade promotion",
+      "evidence": "😎 RT : You’ve met your match. Got status on another airline? Upgrade (+restr):",
+      "confidence": 0.72
+    },
+    {
+      "post_id": "5.69316e+17",
+      "sentiment": "Positive",
+      "emotion": "excitement",
+      "topic": "airline experience and loyalty/status",
+      "evidence": "\"Only way to fly!\" with hashtags \"#Elevate #Gold\" indicates praise and enthusiasm.",
+      "confidence": 0.95
+    },
+    {
+      "post_id": "5.69304e+17",
+      "sentiment": "Negative",
+      "emotion": "frustration",
+      "topic": "Airline status matching",
+      "evidence": "\"you will match my #AmericanAirlines status? Cool!\" reads as sarcastic skepticism about American Airlines matching status.",
+      "confidence": 0.75
+    }
+  ]
+}
