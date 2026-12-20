@@ -8,9 +8,9 @@ then aggregates results into a JSON report and three charts. A separate challeng
 overall and aspect-level analysis.
 
 ```text
-Tweets.csv → select and balance → clean and normalize → LLM analysis ─┐
-                                                                      ├→ report JSON + charts
-Challenge post ───────────────────→ LLM aspect analysis ──────────────┘
+Tweets.csv --> select and balance --> clean and normalize --> LLM analysis --+
+                                                                              +--> report JSON + charts
+Challenge post ---------------------> LLM aspect analysis -------------------+
 ```
 
 Source-dataset sentiment labels are used only to create a balanced sample. They are never sent to
