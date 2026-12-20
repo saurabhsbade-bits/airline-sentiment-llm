@@ -6,7 +6,14 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-outputs/
+outputs/*
 data/*.csv
+!data/sample_posts.csv
+!outputs/results.json
+!outputs/model_responses.jsonl
+!outputs/cleaned_posts.csv
+!outputs/visualizations/
+outputs/visualizations/*
+!outputs/visualizations/*.png
 Assignment-*.pdf
 IMPLEMENTATION_PLAN.md

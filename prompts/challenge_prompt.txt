@@ -1,4 +1,5 @@
-Analyze the complete challenge post, identify the overall Negative sentiment, identify excitement,
-frustration, and anger, extract interface/update, app stability/payment, and customer support aspects,
-assign an aspect sentiment and evidence, provide confidence, and explain why the negative issues
-outweigh the positive interface comment. Return valid JSON.
+Analyze the supplied challenge post independently. Do not assume its overall sentiment, emotions,
+or topics. Determine the overall sentiment as Positive, Negative, Neutral, or Mixed; identify the
+emotions and distinct aspects expressed in the post; assign sentiment, evidence, and confidence to
+each aspect; and briefly justify the overall classification, including how conflicting aspects were
+weighed. Use confidence values from 0.0 to 1.0 and return valid JSON only.

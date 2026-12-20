@@ -21,41 +21,38 @@ Return a JSON object with exactly these fields:
 Use aspect context and recognize sarcasm, slang, abbreviations, hashtags, and emojis.
 """
 
-CHALLENGE_PROMPT = """Analyze this complete post:
+CHALLENGE_TEXT = (
+    "I was excited about the new update because the interface looks much cleaner. "
+    "But the app keeps crashing whenever I try to make a payment. The support team "
+    "has not responded, and I am honestly furious."
+)
 
-"I was excited about the new update because the interface looks much cleaner. But the app keeps crashing whenever I try to make a payment. The support team has not responded, and I am honestly furious."
+CHALLENGE_PROMPT = """Analyze the following social-media post independently. Do not assume its
+overall sentiment or preselect emotions or topics. Decide based only on the text and explain
+mixed or conflicting signals.
 
-Return a JSON object with exactly:
+Post: "{challenge_text}"
+
+Return a JSON object with exactly these fields:
 {{
   "post_id": "challenge-post",
-  "sentiment": "Negative",
-  "emotions": ["excitement", "frustration", "anger"],
+  "sentiment": "Positive|Negative|Neutral|Mixed",
+  "emotions": ["one or more emotions expressed, or Other/Not identifiable"],
   "aspects": [
     {{
-      "topic": "interface/update",
-      "sentiment": "Positive",
-      "evidence": "brief evidence",
-      "confidence": 0.0
-    }},
-    {{
-      "topic": "app stability/payment",
-      "sentiment": "Negative",
-      "evidence": "brief evidence",
-      "confidence": 0.0
-    }},
-    {{
-      "topic": "customer support",
-      "sentiment": "Negative",
-      "evidence": "brief evidence",
+      "topic": "aspect identified from the text",
+      "sentiment": "Positive|Negative|Neutral|Mixed",
+      "evidence": "brief evidence from the post",
       "confidence": 0.0
     }}
   ],
-  "evidence": "short overall evidence",
+  "evidence": "brief evidence supporting the overall classification",
   "confidence": 0.0,
-  "justification": "Explain why the overall sentiment is Negative despite positive interface feedback."
+  "justification": "Briefly explain the overall classification, including how mixed aspects were weighed."
 }}
 
-Keep the answer in JSON and use values from 0.0 to 1.0.
+Identify the distinct aspects yourself; include only aspects supported by the post. Confidence
+values must be from 0.0 to 1.0. Return valid JSON only.
 """
 
 
@@ -78,7 +75,7 @@ def analyze_posts(frame, client) -> tuple[list, list]:
     results = []
     traces = []
     for row in frame.itertuples(index=False):
-        post_id = str(row.tweet_id)
+        post_id = str(row.post_id)
         text = row.clean_text
         prompt = POST_PROMPT.format(post_id=post_id, text=text.replace("{", "(").replace("}", ")"))
         raw = client.complete_json(SYSTEM_PROMPT, prompt)
@@ -93,14 +90,23 @@ def analyze_posts(frame, client) -> tuple[list, list]:
 
 
 def analyze_challenge(client) -> dict:
-    result = client.complete_json(SYSTEM_PROMPT, CHALLENGE_PROMPT)
-    if result.get("sentiment") not in {"Positive", "Negative", "Neutral"}:
+    prompt = CHALLENGE_PROMPT.format(challenge_text=CHALLENGE_TEXT)
+    result = client.complete_json(SYSTEM_PROMPT, prompt)
+    allowed_sentiments = {"Positive", "Negative", "Neutral", "Mixed"}
+    if result.get("sentiment") not in allowed_sentiments:
         raise ValueError("Challenge result has invalid overall sentiment")
     confidence = float(result.get("confidence", -1))
     if not 0 <= confidence <= 1:
         raise ValueError("Challenge confidence must be between 0 and 1")
     if not isinstance(result.get("aspects"), list) or len(result["aspects"]) < 1:
         raise ValueError("Challenge result must contain aspect analysis")
+    for aspect in result["aspects"]:
+        if aspect.get("sentiment") not in allowed_sentiments:
+            raise ValueError("Challenge aspect has invalid sentiment")
+        aspect_confidence = float(aspect.get("confidence", -1))
+        if not 0 <= aspect_confidence <= 1:
+            raise ValueError("Challenge aspect confidence must be between 0 and 1")
+        aspect["confidence"] = aspect_confidence
     result["confidence"] = confidence
     return result
 

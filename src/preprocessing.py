@@ -28,5 +28,6 @@ def preprocess(frame: pd.DataFrame) -> pd.DataFrame:
     frame["clean_text"] = normalized
     frame = frame[frame["clean_text"].str.len() > 0].copy()
     frame = frame.drop_duplicates(subset=["clean_text"]).reset_index(drop=True)
+    frame.insert(0, "post_id", [f"P{index:03d}" for index in range(1, len(frame) + 1)])
     return frame
 

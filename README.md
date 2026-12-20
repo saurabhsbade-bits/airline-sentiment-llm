@@ -15,8 +15,10 @@ The mirror source and original Kaggle page are:
 - https://github.com/meenarapaka/Sentiment-Analysis-on-U.S.-Airline-Dataset
 - Kaggle task: https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment
 
-The application selects 150 posts by default, with 50 posts from each positive, neutral, and negative
-class when available. After preprocessing and duplicate removal, it must retain at least 100 posts.
+The application selects up to 150 posts by default, stratified across positive, neutral, and negative
+source labels using random sampling. Use `--airline` to focus on one brand and `--seed` to make the
+selection reproducible. It assigns generated IDs (`P001`, `P002`, ...) after preprocessing rather
+than using the source CSV's scientific-notation tweet IDs.
 
 ## Setup
 
@@ -83,31 +85,44 @@ or malformed JSON, the client retries up to three times and then reports a diagn
 
 ```bash
 python scripts/download_dataset.py
-python main.py --dataset data/Tweets.csv --limit 3 --provider ollama-cloud --model "$LLM_MODEL"
+python main.py --dataset data/Tweets.csv --limit 3 --airline "Virgin America" --seed 42 --provider ollama-cloud --model "$LLM_MODEL"
 ```
 
 If the small test succeeds, run the assignment analysis:
 
 ```bash
-python main.py --dataset data/Tweets.csv --limit 150 --provider ollama-cloud --model "$LLM_MODEL"
+python main.py --dataset data/Tweets.csv --limit 150 --airline "Virgin America" --seed 42 --provider ollama-cloud --model "$LLM_MODEL"
 ```
 
-The default dataset path is `data/Tweets.csv`; no need to specify `--dataset` after downloading it.
+The default dataset path is `data/Tweets.csv`. The selected airline and seed are recorded in
+`outputs/results.json`. The model provider and model identifier are also recorded there.
 
 The application writes:
 
 - `outputs/results.json`
 - `outputs/model_responses.jsonl`
 - `outputs/cleaned_posts.csv`
+- `data/sample_posts.csv` (five analyzed example posts with their model results)
 - `outputs/visualizations/sentiment_distribution.png`
 - `outputs/visualizations/emotion_distribution.png`
 - `outputs/visualizations/theme_distribution.png`
 
 ## Prayogshala Run Verification
 
-The project was run from Prayogshala's Linux terminal using Ollama Cloud. A full run with
-`--limit 150` completed and analyzed 147 posts after preprocessing. It generated the aggregate JSON,
-model response log, cleaned dataset, and all three visualizations listed above.
+An earlier run from Prayogshala's Linux terminal using Ollama Cloud model
+`deepseek-v4.1-flash` completed with 147 analyzed posts. The review identified that this run used
+file-order selection and source tweet IDs; those issues have since been fixed in the application.
+Rerun the command above to regenerate evidence with the seeded, airline-filtered sample, generated
+post IDs, normalized themes, and a neutral challenge prompt. The model identifier is saved in the
+new `outputs/results.json`.
+
+After the run, commit the generated evidence so it is included with the project:
+
+```bash
+git add data/sample_posts.csv outputs/results.json outputs/model_responses.jsonl outputs/cleaned_posts.csv outputs/visualizations
+git commit -m "Add reproducible airline sentiment analysis evidence"
+git push
+```
 
 For assignment evidence, capture the Prayogshala portal/student credentials and the successful
 terminal output. The screenshots below are from the completed session; its portal session URL is
@@ -115,7 +130,8 @@ temporary and non-reproducible.
 
 ### Screenshots
 
-The following screenshots show the successful Prayogshala run and generated visualizations:
+These screenshots document the earlier successful run. Regenerate them after rerunning the updated
+pipeline so their charts reflect seeded airline-filtered sampling and normalized themes:
 
 ![Prayogshala terminal run showing 147 analyzed posts](docs/screenshots/prayogshala-run.png)
 
@@ -127,8 +143,8 @@ The following screenshots show the successful Prayogshala run and generated visu
 
 ![Theme distribution chart](docs/screenshots/theme-distribution.png)
 
-*The current theme chart counts free-text model topics; several are one-off labels, so the chart
-does not yet show normalized recurring themes.*
+*The earlier theme chart shows free-text topic labels. The updated pipeline groups labels into
+broader themes before charting.*
 
 ## Output Shape
 
